@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1776970579097,
+    "nom": "reginia zangue",
+    "email": "Admin@gmail.com",
+    "password": "$2b$10$4whUgbS03Gc9CYQS40qDae7nGggAkAyfbeA5wwlxl6uhMn1NAotuS",
+    "role": "Membre"
+  },
+  {
+    "id": 1776971994329,
+    "nom": "reginia zangue",
+    "email": "Admin@gmail.com",
+    "password": "$2b$10$WjloLvNOup.3yz3A7m/VFOlMtVZ7Xcjku0OSHVtxjbbvdqFSooX7e",
+    "role": "admin"
+  },
+  {
+    "id": 1776975461378,
+    "nom": "reginia",
+    "email": "Adminis@gmail.com",
+    "password": "$2b$10$4OxqDmiX4LNw9/XvukSwj.mvKvFhgUYMFjW2LGWiuxwIrUrXp8692",
+    "role": "Administrateur"
+  },
+  {
+    "id": 1776975559787,
+    "nom": "AICHA",
+    "email": "aicha@gmail.com",
+    "password": "$2b$10$9WPXdiUh5mfEXTt2x9umhupOnj.PtKAH9fomw7VMQYEtVFbE3CbXC",
+    "role": "Membre"
+  },
+  {
+    "id": 1776976715916,
+    "nom": "jaelle",
+    "email": "jaelle@gmail.com",
+    "password": "$2b$10$AePTBTmH22XnetMG5/.1ReNaLXq.866Tdl9Yjti0fg2avt5QmIoHa",
+    "role": "Membre"
+  }
+]
